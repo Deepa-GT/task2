@@ -59,3 +59,4 @@ This project uses the [Art Institute of Chicago API](https://api.artic.edu/docs/
 ## 📝 License
 
 This project is licensed under the Apache-2.0 License.
+
