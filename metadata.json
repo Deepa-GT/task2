@@ -1,0 +1,5 @@
+{
+  "name": "Art Institute Gallery",
+  "description": "A server-side paginated gallery of artworks from the Art Institute of Chicago with persistent selection.",
+  "requestFramePermissions": []
+}
